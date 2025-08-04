@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>pg01</title>
+    <style>
+        @font-face {
+    font-family: 'leoloadas';
+    src: url(fontes/Italianno-Regular.ttf);
+        
+            
+        }
+        body{
+            background-image: linear-gradient(to right,#1a4058,#573d0d,#8A5B00);
+        }
+        div > p{
+            display: none;
+        }
+        div:hover{
+            color: red;
+            
+        }
+        div:hover > p{
+            display: block;
+            color: #fff;
+            
+        
+            text-align: center;
+        }
+      h1{
+        font-family: 'leoloadas';
+      }
+      picture{
+        padding-left: 153px;
+      }
+      p{
+        text-align: justify;
+        text-indent: 50px;
+      }
+      h1,h2{
+        text-align: center ;
+      }
+      #principal{
+        color: #8A5B00;
+      }
+    </style>
+</head>
+<body>
+
+    <main>
+        <h1 id="principal">Imagens Adaptativas </h1>
+
+        
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis voluptate mollitia, accusamus ut laboriosam blanditiis excepturi nesciunt magnam delectus nobis minima fugit porro accusantium inventore, nemo voluptatem ad consectetur incidunt? Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repellendus aspernatur reprehenderit quos! Quidem recusandae alias aut tenetur? Accusamus, repellat aspernatur quasi eius non reiciendis? Eligendi harum possimus perspiciatis repellendus dolore. <a href="all.html">preview</a></p>
+        <picture>
+            <source media="(max-width:750px )" srcset="fotos/image_300px.webp" type="image/JPG">
+            <source media="(max-width:1050px )" srcset="fotos/image_700px.webp" type="image/JPG">
+            <img src="fotos/image_1000px.webp" alt="imagem grande">
+        </picture>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aperiam veritatis, beatae pariatur iure vitae repudiandae quod cupiditate corrupti ipsam, voluptatum commodi. Esse perferendis consequuntur eos veniam. Culpa ipsa incidunt laudantium? Lorem ipsum dolor sit amet consectetur adipisicing elit. Deserunt perspiciatis repellendus maxime amet, tenetur dolore soluta possimus odit. Voluptate sit sequi, ut id necessitatibus quia unde obcaecati esse eius nam.</p>
+ 
+             <h2>clique no páragrafo abaixo</h2>
+             <div>
+                clique aqui
+                <p>
+                    <picture>
+            <source media="(max-width:750px )" srcset="fotos/image_300px.webp" type="image/JPG">
+            <source media="(max-width:1050px )" srcset="fotos/image_700px.webp" type="image/JPG">
+            <img src="fotos/image_1000px.webp" alt="imagem grande">
+                   </picture>
+            </p>
+             </div>
+             <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquam et laudantium asperiores alias delectus reprehenderit tempore earum, quae hic id commodi praesentium libero debitis natus illum exercitationem enim cum inventore?Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellendus nulla ab aliquid recusandae asperiores rerum odio laudantium, sit illo voluptas harum velit deserunt impedit vitae vel et ipsa labore adipisci.
+
+             </p>
+    </main>
+
+
+</body>
+</html>

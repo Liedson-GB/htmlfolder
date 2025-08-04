@@ -1,0 +1,125 @@
+@charset "UTF-8";
+@font-face {
+    font-family:pikachu ;
+    src: url(fontes/idroid.otf);
+    
+}
+*{
+ font-family: Arial, Helvetica, sans-serif;
+ margin: 0px;
+ padding: 0px;
+ background-color: 
+}
+body{
+    background-color: #51b57d86;
+}
+header{
+    background-color:#198136d9;
+    height: 130px;;
+    box-shadow:  0px 3px 4px 0px black;
+}
+header > h1 {
+    color: #fff;
+    padding-top: 20px;
+    font-size: 25px;
+    text-align: center ;
+}
+header > p{
+    color: #fff;
+    margin-top: 15px;
+    text-align: center;
+   
+
+}
+header > nav > a{
+    color: #fff;
+    text-decoration: none;
+    margin-right: 15px;
+    padding-left: 10px;
+}
+header > nav{
+    margin-top: 22px;
+    
+}
+main{
+    margin: auto;
+    width: 500px;
+    border: 2px solid #c6c5a5e0;
+    background-color: #fff;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+main > h1{
+  font:normal bold 20px 'pikachu';
+  color: #018f3f;
+  margin: 15px;
+
+  
+
+}
+main > p{
+    margin: 10px;
+    text-indent: 30px;
+    text-align: justify;
+    display: flex;
+}
+.subititulo{
+    background-color: #018f3f11;
+}
+section > iframe{
+    margin:auto;
+}
+ol{
+    list-style: none;
+    display: inline;
+}
+aside{
+    background-color: #34965f;
+    width: 460px;
+    margin: auto;
+    height: 30px;
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    color: #fff;
+}
+aside > p{
+    padding: 7px;
+}
+article{
+    width: 420px;
+    padding: 20px;
+    background-color:#51b57d86 ;
+    margin: auto;
+    border-bottom-left-radius:10px;
+    border-bottom-right-radius: 10px;
+   
+
+}
+article > p{
+    text-indent:20px;
+    margin: 10px;
+    text-align: justify;
+}
+article > p > a{
+    text-decoration: none;
+    color: black;
+}
+
+footer{
+    margin-top: 15px;
+    
+}
+footer > p{
+    background-color: #0a5028df;
+    height: 25px;
+    padding: 5px;
+    text-align: center ;
+    color: #fff;
+}
+ol > li::before{
+    content: '✓';
+    
+}
+.irina{
+    display: block;
+}

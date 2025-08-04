@@ -1,0 +1,33 @@
+@charset "UTF-8";
+body{
+    background-color: rgb(132, 171, 149);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 10px;
+}
+h1{
+    color: rgb(219, 219, 32);
+}
+h2{
+    color: rgb(155, 93, 22);
+}
+h1#picatchu{
+    text-align: center;
+    background-color: blue;
+    color: #fff;
+
+}
+p{
+    text-indent: 3em;
+    text-align: justify;
+    
+}
+
+.basico{
+    color: rgb(127, 255, 165);
+}
+.intermediario{
+     color: rgba(198, 91, 34, 0.929);
+}
+.avançado{
+     color: rgb(253, 127, 255);
+}

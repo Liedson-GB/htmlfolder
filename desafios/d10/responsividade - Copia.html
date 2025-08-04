@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsividade</title>
+    <style>
+
+        *{
+         font-family: sans-serif;
+        }
+        body{
+            background-color: grey;
+        }
+        main{
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: auto;
+            max-width: 800px;
+            min-width: 320px;
+            
+        }
+       
+           
+        }
+        a{
+            text-decoration: none;
+            
+
+        }
+        a::after{
+            content:'\00A0\1F517\00A0' ;
+        }
+        a:hover{
+            color: pink;
+            background-color: blue;
+            border-radius: 5px;
+            transition-duration: 0.50s;
+        }
+        .home{
+            display: flex;
+            justify-content: space-between;
+            gap: 38px;
+        }
+        .home_text{
+            flex: 1;
+        }
+        .home_image{
+            flex: 1;
+        }
+        .home h1{
+            text-align: center ;
+            color: yellowgreen;
+        }
+        .home p{
+            max-width: 200px ;
+            text-align: center ;
+            margin: auto;
+        }
+        .home button {
+            padding: 15px;
+            margin: 15px;
+        }
+        .button1{
+            background-color: rgb(49, 28, 96);
+            border-radius: 15px;
+            color: #fff;
+            outline: none;
+
+        }
+        .button1:hover{
+            color: aqua;
+            background-color: red;
+            transition: 5s;
+            outline: none;
+        }
+        .button2{
+             background-color: rgb(49, 28, 96);
+            border-radius: 15px;
+            color: #fff;
+            outline: none;
+        }
+        .button2:hover{
+            color: aqua;
+            background-color: red;
+            transition: 5s;
+            outline: none;
+            }
+            .video{
+                background-color: blueviolet;
+                margin:0px -20px;
+                 padding: 20px;
+                 padding-bottom: 59%;
+               position: relative;
+                
+            }
+            .video > iframe{
+              position: absolute;
+              top: 3%;
+              left: 3%;
+              width:95%;
+              height: 95%;
+            }
+    </style>
+</head>
+<body>
+    <main>
+        <h1>teste de Responsividade</h1>
+        <p>Lorem ipsum dolor sit amet<a href="#"> consectetur</a> adipisicing elit. Dolores error iste aspernatur iure ducimus incidunt nisi tempora repellendus numquam harum consequuntur quas obcaecati delectus, libero temporibus officia. Exercitationem, facere ipsa. Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita cum deleniti vero delectus voluptatibus quisquam illo voluptate, rerum porro mollitia? Possimus eaque molestiae dolorem voluptate tempora perspiciatis totam ad consequuntur! Lorem ipsum dolor sit, amet consectetur adipisicing elit. Reprehenderit qui rerum animi ea voluptatibus distinctio molestias culpa, voluptatem asperiores aut nostrum dolorem, mollitia adipisci illum natus labore numquam iusto voluptate! Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab quibusdam sed dolorem molestiae ullam deleniti culpa minima consequatur mollitia libero, quae voluptates at, esse quidem dolorum repudiandae cupiditate quis delectus.</p>
+        <section class="home">
+            <div class="home_text">
+             <h1> Seja bem vindo a nossa escola </h1>
+             <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit.</p>
+             <button class="button1"> nossos cursos </button>
+             <button class="button2"><a href="https://www.youtube.com/watch?v=qzOaGgN7UBw" target="_blank" rel="external"> actividades</a> </button>
+            </div>
+            <div class="home_image">
+            <img src="imagens/bugdroid.png" alt=" bugdroid">
+            </div>
+        </section>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi, rerum ipsam doloremque ex eaque, labore similique corporis iusto alias nemo, illum natus dicta aliquid quo velit necessitatibus est sit fugiat. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Architecto totam vitae fuga dignissimos quis debitis sed unde cupiditate ex? Quae obcaecati aperiam labore minus explicabo id dolore, odio eum inventore? Lorem ipsum dolor, sit amet consectetur adipisicing elit. Adipisci sunt id quia aliquid tempora repudiandae sit dolorum veniam eius necessitatibus nesciunt tenetur blanditiis, tempore vel, officiis rerum? Provident, consectetur repellendus.</p>
+        <div class="video">
+            <iframe width="450" height="300" src="https://www.youtube.com/embed/qzOaGgN7UBw?si=ZjRQ37Y-mUYsvOuo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            
+        </div>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam excepturi, odio cum numquam possimus explicabo! Sed doloribus consectetur sapiente sunt itaque neque assumenda, architecto molestiae, ex, ipsam eius vero reiciendis?Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequuntur voluptatem repellendus rem qui fugiat! Laboriosam dolorum soluta eius. Sequi quisquam fugit obcaecati quidem quis quae harum, quam qui aliquid facere! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsam sint enim deleniti veritatis inventore ipsa error placeat. Pariatur perferendis omnis similique rerum totam, praesentium, dolores a quod tenetur corporis itaque!</p>
+    </main>
+</body>
+</html>

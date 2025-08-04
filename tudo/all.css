@@ -1,0 +1,36 @@
+@charset "UTF-8";
+@font-face {
+    font-family: 'picatchu';
+    src: url(fontes/Handjet-VariableFont_ELGR\,ELSH\,wght.ttf);
+
+
+}
+@font-face {
+    font-family: 'leoloadas';
+    src: url(fontes/Italianno-Regular.ttf);
+}
+body{
+    background-image: linear-gradient(to left,#1a4058,#573d0d,#8A5B00);
+    padding-top: 30px;
+}
+main{
+    width: 500px;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    margin: auto;
+    background-color: #fff;
+    padding: 10px;
+    text-align: justify;
+    text-indent: 3em;
+}
+h1{
+    font-family:'picatchu' ;
+    text-align: center;
+    color:#A65D03;
+}
+h2{
+    font-family: 'leoloadas';
+    font-size: 3em;
+    color: #c5970d;
+}

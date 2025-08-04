@@ -1,0 +1,99 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    justify-items: center;
+    min-height: 100vh;
+    background-color: rgba(0, 140, 255, 0.551);
+    background-size: cover;
+    background-position: center;
+
+}
+.container{
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 15px;
+    color: #fff;
+    padding: 300px 130px;
+    box-shadow:0 0 10px;
+}
+.container h1{
+    font-size: 37px;
+    text-align: center;
+}
+.input-box{
+    position: relative;
+    width: 100%;
+    height: 30px;
+    margin: 15px 0 ;
+
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+   background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    outline: none;
+    color: #fff;
+    padding: 15px 1px 20px 15px;
+}
+
+.input-box input::placeholder{
+    color: #0d0c0c;
+
+}
+
+.remember-forgot{
+    display: flex;
+    justify-content:space-between;
+
+}
+.remember-forgot label input{
+    accent-color:#ffffff;
+    margin-right: 20px;
+}
+
+.remember-forgot a {
+    outline: none;
+}
+.remember-forgot a:hover{
+    
+}
+
+    
+.liedson{
+ width: 100%;
+ height: 50px;
+ border: none;
+ background-color: #fff;
+ border-radius: 40px;
+ cursor: pointer;
+ font-size: 20px;
+ color: #333;
+ font-weight: 600;
+ box-shadow: #0d0c0c;
+}
+.liedson:hover{
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: #fff;
+}
+p{
+    text-align: center;
+
+}
+p a {
+    text-decoration: none;
+    color: #fff;
+
+}
+p a:hover{
+    text-decoration: underline;
+}

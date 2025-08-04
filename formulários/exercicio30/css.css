@@ -1,0 +1,91 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+}
+body{
+    width: 100%;
+   background: url(OIP\ \(6\).webp);
+   background-position: center;
+   background-size: cover;
+
+}
+
+.container{
+    justify-content: center;
+    justify-items: center;
+    padding: 30%;
+}
+.container header {
+    text-align: center;
+    font-size: 50px;
+}
+.input-box {
+    margin: 20px;
+    height: 30px;
+    
+}
+.input-box input{
+    height: 40px;
+    width: 280px;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+    
+
+}
+.checkbox{
+    text-align: justify;
+    padding-left: 22px;
+    accent-color:  blue;
+}
+.checkbox a{
+    padding-left: 60px;
+}
+.submit{
+    padding: 12px;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    width: 200px;
+    text-align: center;
+}
+.submit input{
+    border-radius: 15px;
+    height: 40px;
+    width: 130px;
+    padding-left: 15px;
+    border: none;
+    margin-left: 80px ;
+    cursor: pointer;
+    
+}
+
+
+.submit p {
+    color: black;
+    text-align: center;
+    padding-left: 50px;
+    width: 100%;
+    text-decoration: none;
+
+}
+.submit p a{
+    text-decoration: none;
+    color: black;
+}
+.submit p a:hover{
+    text-decoration: underline;
+}
+.checkbox a{
+    text-decoration: none;
+    color: black;
+}
+.checkbox a:hover{
+    text-decoration: underline;
+}
+.input-box input::placeholder{
+    text-align: justify;
+    font-size: 17px;
+    padding-left: 8px;
+   
+
+}

@@ -1,0 +1,18 @@
+@charset "UTF-8";
+body{
+    font: italic, bold, 2em, 'sans-serif' ; 
+    
+}
+h1{
+    text-align: center ;
+
+}
+h2{
+    text-align: center;
+
+}
+p{
+    text-align: justify;
+    padding: 10px;
+    text-indent: 9em;
+}
